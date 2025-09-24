@@ -39,6 +39,5 @@ PRODUCT_GMS_CLIENTID_BASE := android-samsung
 # Use the latest approved GMS identifiers
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="gts4lvwifixx-user 11 RP1A.200720.012 T720XXS3DWA1 release-keys" \
-    BuildFingerprint=samsung/gts4lvwifixx/gts4lvwifi:11/RP1A.200720.012/T720XXS3DWA1:user/release-keys \
     DeviceProduct=gts4lvwifixx \
     SystemName=gts4lvwifixx
